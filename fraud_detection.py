@@ -1,0 +1,21 @@
+import pandas as pd
+
+df= pd.read_csv("Data/creditcard.csv")
+
+print("#" * 50)
+print("\n Credit Card Fraud detection Dataset")
+print("#" * 50)
+
+
+print("\nDataset Shape:")
+print(df.shape)
+
+print("\n Column Names: ")
+print(df.columns)
+
+print("\n Dataset Information: ")
+print(df.info())
+
+print("\n Summaty Statistics: ")
+print(df.describe())
+
