@@ -1,0 +1,12 @@
+Credit Card Fraud Detection Dataset
+
+The dataset is not included in this repository because it exceeds GitHub's 100 MB file size limit.
+
+Download the dataset from:
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
+After downloading, place:
+
+creditcard.csv
+
+inside this Data folder.
