@@ -19,3 +19,11 @@ print(df.info())
 print("\n Summaty Statistics: ")
 print(df.describe())
 
+
+# Class Distribution  
+
+print("\n Class Distribution: ")
+print(df["Class"].value_counts())
+
+print("\n Class Distribution Percentage: ")
+print(df["Class"].value_counts(normalize = True) * 100)
